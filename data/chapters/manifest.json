@@ -1,0 +1,95 @@
+{
+  "totalVerses": 701,
+  "chapters": [
+    {
+      "id": 1,
+      "file": "chapter-01.json",
+      "verseCount": 47
+    },
+    {
+      "id": 2,
+      "file": "chapter-02.json",
+      "verseCount": 72
+    },
+    {
+      "id": 3,
+      "file": "chapter-03.json",
+      "verseCount": 43
+    },
+    {
+      "id": 4,
+      "file": "chapter-04.json",
+      "verseCount": 42
+    },
+    {
+      "id": 5,
+      "file": "chapter-05.json",
+      "verseCount": 29
+    },
+    {
+      "id": 6,
+      "file": "chapter-06.json",
+      "verseCount": 47
+    },
+    {
+      "id": 7,
+      "file": "chapter-07.json",
+      "verseCount": 30
+    },
+    {
+      "id": 8,
+      "file": "chapter-08.json",
+      "verseCount": 28
+    },
+    {
+      "id": 9,
+      "file": "chapter-09.json",
+      "verseCount": 34
+    },
+    {
+      "id": 10,
+      "file": "chapter-10.json",
+      "verseCount": 42
+    },
+    {
+      "id": 11,
+      "file": "chapter-11.json",
+      "verseCount": 55
+    },
+    {
+      "id": 12,
+      "file": "chapter-12.json",
+      "verseCount": 20
+    },
+    {
+      "id": 13,
+      "file": "chapter-13.json",
+      "verseCount": 35
+    },
+    {
+      "id": 14,
+      "file": "chapter-14.json",
+      "verseCount": 27
+    },
+    {
+      "id": 15,
+      "file": "chapter-15.json",
+      "verseCount": 20
+    },
+    {
+      "id": 16,
+      "file": "chapter-16.json",
+      "verseCount": 24
+    },
+    {
+      "id": 17,
+      "file": "chapter-17.json",
+      "verseCount": 28
+    },
+    {
+      "id": 18,
+      "file": "chapter-18.json",
+      "verseCount": 78
+    }
+  ]
+}
